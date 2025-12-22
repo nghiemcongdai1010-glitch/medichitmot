@@ -69,10 +69,30 @@
     
     <!-- UI Vandiep -->
     <div id="ui-layer">
-        <!-- Vandiep -->
+        <!-- Ghi chú mới - sẽ ẩn cùng nút -->
+        <div id="start-note" style="
+            margin-bottom: 15px;
+            text-align: center;
+        ">
+            <span class="guide" style="
+                display: inline-block;
+                background: rgba(0, 0, 0, 0.4);
+                padding: 8px 25px;
+                border-radius: 20px;
+                font-size: 14px;
+                color: rgba(255, 255, 255, 0.95);
+                border: 1px solid rgba(255, 215, 0, 0.5);
+                box-shadow: 0 0 15px rgba(255, 0, 0, 0.4);
+            ">
+                🎄 <b>Dùng 1 tay</b> - Để camera thấy toàn bộ cánh tay
+            </span>
+        </div>
+    
+        <!-- Hướng dẫn cử chỉ cũ -->
         <div class="guide">
             🖐 <b>Open:</b> Explode &nbsp;|&nbsp; 👌 <b>Pinch:</b> Bung ảnh &nbsp;|&nbsp; ✊ <b>Fist:</b> Tree
         </div>
+    
         <button id="btnStart" onclick="startSystem()">START MAGIC</button>
     </div>
 
@@ -476,6 +496,7 @@
 
         function startSystem() {
             document.getElementById('btnStart').style.display = 'none';
+document.getElementById('start-note').style.display = 'none';
             bgMusic.play().catch(e => console.log(e));
             init3D();
 
